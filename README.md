@@ -106,19 +106,6 @@ SentinelGate helps control API traffic, prevent excessive requests, enforce conc
 
 ---
 
-## 📸 Dashboard Preview
-
-Add your actual dashboard screenshots here after creating a `screenshots` folder in the repository.
-
-Suggested screenshots:
-- Live Monitoring Dashboard
-- Traffic Simulator
-- Request Logs
-- Rate Limit Rules
-- API Clients
-
----
-
 ## ⚙️ Getting Started
 
 ### Prerequisites
