@@ -1,0 +1,11 @@
+#!/usr/bin/env sh
+set -e
+if command -v mvn >/dev/null 2>&1; then
+    exec mvn "$@"
+fi
+LOCAL_MVN="$HOME/.m2/wrapper/dists/apache-maven-3.9.16-bin/5grr65jo27hi51sujmtcldfovl/apache-maven-3.9.16/bin/mvn"
+if [ -x "$LOCAL_MVN" ]; then
+    exec "$LOCAL_MVN" "$@"
+fi
+echo "Maven not found. Please install Maven 3.9+ or run via Docker." >&2
+exit 1
